@@ -1,0 +1,6 @@
+{
+  "name": "edge-forward-service",
+  "version": "1.0.0",
+  "description": "Edge relay service",
+  "private": true
+}
